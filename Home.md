@@ -1,1 +1,1 @@
-Welcome to the networking-lab1 wiki!
+Elementos de red, tipos de redes, topologías, arquitecturas, servicios, modelos, protocolos, etc.
