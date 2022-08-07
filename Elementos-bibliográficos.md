@@ -1,1 +1,1 @@
-Íñigo Griera, J. (2013) Estructura de redes de computadores. Barcelona: Editorial UOC. Available at: https://search-ebscohost-com.ez.unisabana.edu.co/login.aspx?direct=true&AuthType=ip&db=edsebk&AN=954951&lang=es&site=eds-live&scope=site .
+Íñigo Griera, J. (2013) Estructura de redes de computadores. Barcelona: Editorial UOC.
