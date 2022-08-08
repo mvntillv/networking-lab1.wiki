@@ -1,4 +1,4 @@
-# Laboratorio No.1 - Redes y comunicación de datos
+# Laboratorio No.1 - Redes y comunicación de datos (WIP)
 
 ## Introducción
 
