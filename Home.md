@@ -4,6 +4,13 @@
 
 ## Red
 ### Elementos de red:
+1. Servidor
+2. Nube
+3. Cablemódem
+4. Router inalámbrico
+5. Computadora personal
+6. Dos computadoras portátiles
+7. Tres teléfonos inteligentes
 
 ### Tipo de red:
 
