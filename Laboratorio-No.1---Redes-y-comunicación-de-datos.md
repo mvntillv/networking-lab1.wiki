@@ -72,7 +72,7 @@ El modelo usado en la red simulada es el OSI, este modelo es un conjunto de prot
 6. DHCP:
 7. DNS:
 
-## **Conclusión**
+## **Conclusiónes**
 -Se logro simular exitosamente una red tipo LAN que permite al router de la familia conectarse al servidor de la pagina cisco.com.
 -Se logro simular una red con topología de estrella siendo el router el nodo central, por lo que cualquier dispositivo que la familia quiera usar se puede conectar al router y acceder así mismo a la pagina cisco.com.
 
