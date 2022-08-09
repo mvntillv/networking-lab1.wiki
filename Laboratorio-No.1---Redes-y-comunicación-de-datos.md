@@ -66,14 +66,14 @@ El modelo usado en la red simulada es el OSI, este modelo es un conjunto de prot
 ### **Protocolos:**
 1. Ethernet: Es una tecnología que nació hace varias décadas y que vincula software o hardware entre sí, mediante cables de redes LAN. De esta manera ethernet permite el intercambio de datos entre terminales.
 2. DSL: Es una tecnología de módem que utiliza las líneas telefónicas existentes para transportar datos de gran ancho de banda, como multimedia y video, a los suscriptores del servicio. DSL proporciona acceso dedicado a la red pública punto a punto.
-3. PPP: El protocolo punto a punto 
+3. PPP: El protocolo punto a punto admite la transmisión de paquetes de red a través de un enlace serial punto a punto mediante la especificación de mecanismos de tramas para encapsular protocolos de red.
 4. PPPoE: Es un protocolo de capa de enlace que encapsula tramas de PPP en tramas Ethernet. PPPoE permite que varios hosts en una Ethernet se conecten a un servidor de acceso remoto de banda ancha.
-5. IPv4:
-6. DHCP:
-7. DNS:
+5. IPv4: El protocolo de internet usa direcciones de 32 bits con hasta 12 caracteres en cuatro bloques de tres caracteres cada uno, como 155.193.142.131. El DNS los convierte en nombres de dominio.
+6. DHCP: El protocolo de configuración dinámica de host es un protocolo cliente-servidor que proporciona automáticamente un host de IP, con su dirección IP y otra información, como la máscara de subred y la puerta de enlace predeterminada.
+7. DNS: El sistema de nombres de dominio, convierte las direcciones IP (Lectura de máquina) a nombres de dominio más fáciles de memorizar.
 
 ## **Conclusiónes**
--Se logro simular exitosamente una red tipo LAN que permite al router de la familia conectarse al servidor de la pagina cisco.com.
+-Se logró simular exitosamente una red tipo LAN que permite al router de la familia conectarse al servidor de la pagina www.cisco.com.
 -Se logro simular una red con topología de estrella siendo el router el nodo central, por lo que cualquier dispositivo que la familia quiera usar se puede conectar al router y acceder así mismo a la pagina cisco.com.
 
 ## **Referencias**
@@ -83,3 +83,5 @@ El modelo usado en la red simulada es el OSI, este modelo es un conjunto de prot
 Berná Galiano, J. A., Pérez Polo, M., & Crespo Martínez, L. M. (2002). Redes de computadores para ingenieros en informática. Digitalia.
 
 Tanenbaum AS, Wetherall DJ. Redes de Computadoras. Quinta edición.; 2012.
+
+Cisco, “Academia de Networking de Cisco Systems: Guía del primer año CCNA 1 y 2”. 3º Edición. Cisco Press, Madrid, 2008.
