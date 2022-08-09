@@ -33,13 +33,11 @@ La topología lógica de una red define la manera como se conectan los elementos
 Esta red es una combinación de distintas topologías: Primero, identificamos la topología de la subred familiar (Dispositivos personales a enrutador), la cuál es de tipo estrella, pues cada dispositivo, por separado, se conecta a un punto central (Enrutador de casa). 
 Por último, podríamos afirmar que nuestra red simulada representa una parte muy pequeña de una red mucho más grande y compleja (Internet), por lo que debemos hablar de la topología de malla: Esta se efectúa mediante redes WAN (Wide Area Network) y contiene múltiples caminos; si uno de estos caminos falla, o está congestionado por el tráfico, la información puede tomar un rumbo distinto para llegar al mismo destino. El ejemplo más general de este tipo de red es la internet, donde comúnmente se usan enrutadores para interconectar redes separadas.
 
-#De aquí pa abajo ahorita se pone jaja
+### **Arquitectura:**
+Desde un punto de vista tipológico, la arquitectura es respectivamente calificada como LAN (Local Area Network), MAN (Metropolitan Area Network) y WAN (Wide Area Network). La red simulada en este proyecto es de corto alcance, para el uso de una pequeña familia mientras están en su hogar por lo que es de tipo LAN.
 
-### **Arquitectura**:
-Desde un punto de vista tipológico, la arquitectura es respectivamente calificada como LAN (Local Area Network), MAN (Metropolitan Area Network) y WAN (Wide Area Network), La red simulada en este proyecto es de corto alcance, para el uso de una pequeña familia mientras están en su hogar por lo que es de tipo LAN.
-
-### Modelo:
-El modelo usado en la red simulada es el osi, este modelo es un conjunto de protocolos que controla la comunicación entre los sistemas de la red. Consiste en dividir el sistema en 7 capas abstractas, cada una con una función específica y con comunicación entre la capa anterior y posterior a ella.
+### **Modelo:**
+El modelo usado en la red simulada es el OSI, este modelo es un conjunto de protocolos que controla la comunicación entre los sistemas de la red. Consiste en dividir el sistema en 7 capas abstractas, cada una con una función específica y con comunicación entre la capa anterior y posterior a ella.
 - La capa 7 es responsable de los protocolos y la manipulación de datos de los que depende el software para presentar datos significativos al usuario.
 - La capa 6 está encargada de la traducción, el cifrado y la compresión de los datos, lo que hace que los datos se preparen para su consumo por las aplicaciones.
 - La capa 5 es la responsable de la apertura y cierre de comunicaciones entre dos dispositivos, se asegura de que la sesión permanezca abierta hasta que se transfieran todos los dato, y así mismo que se cierre a tiempo para no desperdiciar recursos.
@@ -48,6 +46,15 @@ El modelo usado en la red simulada es el osi, este modelo es un conjunto de prot
 - La capa 2 cumple la misma función que la 3, pero entre dispositivos de la misma red, rompiendo los paquetes de la capa de red en trozos más pequeños, y también controla errores como la capa de transporte pero dentro de la misma red.
 - La capa 1 es la capa física formada por cables y donde los datos se convierten en una secuencia de bits.
 
-## Conclusión
+### **Protocolos:**
+1. Ethernet: Es una tecnología que nació hace varias décadas y que vincula software o hardware entre sí, mediante cables de redes LAN. De esta manera ethernet permite el intercambio de datos entre terminales.
+2. DSL: Es una tecnología de módem que utiliza las líneas telefónicas existentes para transportar datos de gran ancho de banda, como multimedia y video, a los suscriptores del servicio. DSL proporciona acceso dedicado a la red pública punto a punto.
+3. PPP: El protocolo punto a punto 
+4. PPPoE: Es un protocolo de capa de enlace que encapsula tramas de PPP en tramas Ethernet. PPPoE permite que varios hosts en una Ethernet se conecten a un servidor de acceso remoto de banda ancha.
+5. IPv4:
+6. DHCP:
+7. DNS:
 
-## Referencias
+## **Conclusión**
+
+## **Referencias**
