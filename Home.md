@@ -7,6 +7,11 @@ En el escenario final de la práctica comprenderemos cómo nuestros dispositivos
 Nota: Para esta práctica se ha omitido el uso de la disposición física de Cisco Packet Tracer, nos centraremos únicamente en la disposición lógica.
 
 ## **Red**
+### **Tipo de red:**
+Demos un vistazo a un escenario real: Normalmente, cuando navegamos por una red, nos encontramos muy lejos de los servidores que alojan los programas de usuario. La interacción cliente-servidor puede ocurrir en todo tipo de red, pero es común que se presente en las redes más extensas: Redes de área amplia (WAN) e internet, la cual sabemos que es la red principal a nivel mundial (Unión de múltiples subredes). 
+Redes WAN (Wide Area Network): Este tipo de redes abarcan una extensa área geográfica, por lo general países o un continente. internet, siendo más En general, las interacciones que ocurren en la internet 
+En este escenario, acercándonos a la realidad, esta red podría ser parte de una red de área extensa o simplemente de la internet, puesto que el servidor podría ubicarse en una ciudad, un país o un continente distinto al del cliente.
+
 ### **Hardware de red:**
 Esta red simulada está compuesta por siete tipos de elementos de red distintos:
 1. Servidor: El servidor es un elemento físico presente en una red de comunicación de datos, en la que funcionan uno o más programas de usuario (Software), además de su sistema operativo. Fundamentalmente, todos los ordenadores pueden usarse como servidores haciendo uso del software requerido. En esta simulación, el servidor se conecta a una nube mediante un cable directo, este es un cable de alambre de cobre de par trenzado para uso en red LAN (Local Area Network).
@@ -22,13 +27,6 @@ Esta red simulada está compuesta por siete tipos de elementos de red distintos:
 6. Computadoras portátiles: Este tipo de ordenadores generalmente integran una tarjeta Wi-Fi capaz de mantener una conexión a internet de forma inalámbrica. Para esta simulación usamos dos computadoras de este tipo.
 
 7. Teléfonos inteligentes: Estos dispositivos compactos son un “ordenador de bolsillo” e integran tecnologías capaces de intercambiar información sin necesidad de cables, por medio de transmisión de señales. Para esta simulación usamos tres dispositivos de este tipo.
-
-
-### **Tipo de red:**
-Demos un vistazo a un escenario real: Normalmente, cuando navegamos por una red, nos encontramos muy lejos de los servidores que alojan los programas de usuario. La interacción cliente-servidor puede ocurrir en todo tipo de red, pero es común que se presente en las redes más extensas: Redes de área amplia (WAN) e internet, la cual sabemos que es la red principal a nivel mundial (Unión de múltiples subredes). 
-Redes WAN (Wide Area Network): Este tipo de redes abarcan una extensa área geográfica, por lo general países o un continente. internet, siendo más En general, las interacciones que ocurren en la internet 
-En este escenario, acercándonos a la realidad, esta red podría ser parte de una red de área extensa o simplemente de la internet, puesto que el servidor podría ubicarse en una ciudad, un país o un continente distinto al del cliente.
-
 
 ### **Topología**:
 La topología lógica de una red define la manera como se conectan los elementos al medio de transmisión. Cuando se habla de topología de red, principalmente se refiere a tres tipos: Topología en bus, anillo y estrella, aunque también existen topologías híbridas (Combinaciones de topologías) u otras de tipo más complejo. 
