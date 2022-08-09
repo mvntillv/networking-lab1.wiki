@@ -1,28 +1,46 @@
-# Laboratorio No.1 - Redes y comunicación de datos (WIP)
+# **Laboratorio No.1 - Redes y comunicación de datos**
 
-## Introducción
+## **Introducción**
+¿Cómo se establece una red de comunicación de datos que permita a una familia navegar por una página web desde su casa, desde sus dispositivos personales?
+El objetivo de esta wiki es exponer de forma minuciosa los componentes y el funcionamiento de una red básica hecha mediante el software de simulación de redes Cisco Packet Tracer, con el fin de ilustrar las interacciones cotidianas cliente-servidor de una forma clara y precisa. 
+En el escenario final de la práctica comprenderemos cómo nuestros dispositivos electrónicos pueden conectarse a una red y establecer comunicación con un servidor. Hay que recordar que esta simulación no es una representación total de la realidad, en cambio, nos ayudaremos de suposiciones (Aunque pocas) para comprender mejor el funcionamiento de la red.
+Nota: Para esta práctica se ha omitido el uso de la disposición física de Cisco Packet Tracer, nos centraremos únicamente en la disposición lógica.
 
-## Red
-### Elementos de red:
-1. Servidor
-2. Nube
-3. Cablemódem
-4. Router inalámbrico
-5. Computadora personal
-6. Dos computadoras portátiles
-7. Tres teléfonos inteligentes
+## **Red**
+### **Hardware de red:**
+Esta red simulada está compuesta por siete tipos de elementos de red distintos:
+1. Servidor: El servidor es un elemento físico presente en una red de comunicación de datos, en la que funcionan uno o más programas de usuario (Software), además de su sistema operativo. Fundamentalmente, todos los ordenadores pueden usarse como servidores haciendo uso del software requerido. En esta simulación, el servidor se conecta a una nube mediante un cable directo, este es un cable de alambre de cobre de par trenzado para uso en red LAN (Local Area Network).
 
-### Tipo de red:
+2. Nube: La nube en Packet Tracer representa toda una red que no necesariamente se encuentra bajo nuestro control, como una red ISP (Internet Service Provider). Este elemento se usa para representar cualquier tecnología adicional diferente de Ethernet o serial. Para que esta nube transfiera información de una conexión a otra, hay que establecer circuitos virtuales permanentes, de manera que estos aseguren que el tráfico fluya correctamente por la red. En la red simulada, la nube se conecta al cable módem mediante un cable de tipo coaxial: Cable con dos conductores en un mismo eje (Un cilindro exterior en forma de malla metálica trenzada y un núcleo de cobre que transporta la información). 
 
-### Topología:
+3. Cable módem: El cable módem transfiere la información mediante líneas de televisión por cable locales, cambiando entre señales analógicas y digitales. Este tipo de módem, junto a los de tecnología DSL (Digital Subscriber Line), son los dos tipos principales de acceso a internet de banda ancha. Este cable módem en particular, ofrece velocidades de transferencia de datos entre 1,5 y 2,5 Mbps, aunque la tasa de bits de un servicio de cable módem varía entre 2 y 100 Mbps o más. En esta simulación, el cable módem se conecta al enrutador familiar mediante un cable directo, este es un cable de alambre de cobre de par trenzado para uso en red LAN (Local Area Network).
 
-### Arquitectura:
+4. Router inalámbrico: Estos son los dispositivos físicos que los proveedores de servicios de internet distribuyen para que el usuario final pueda conectarse a la red de internet por cable o xDSL (x Digital Subscriber Line). Este enrutador Wi-Fi mezcla las funciones de red de un enrutador y un punto de acceso inalámbrico.
 
-### Servicios y protocolos:
+5. Computadora personal: Es común que en un hogar haya una computadora de escritorio; las computadoras más recientes pueden incluir tarjetas Wi-Fi para permitir una conexión a internet con transmisión inalámbrica, pero la mayoría de estas usa una conexión por cable para entrar a la internet. Este es el único dispositivo conectado vía cable, los otros dispositivos de la red familiar establecen una conexión inalámbrica. En nuestra red simulada, la computadora personal se conecta al enrutador mediante un cable directo, este es un cable de alambre de cobre de par trenzado para uso en red LAN (Local Area Network).
+
+6. Computadoras portátiles: Este tipo de ordenadores generalmente integran una tarjeta Wi-Fi capaz de mantener una conexión a internet de forma inalámbrica. Para esta simulación usamos dos computadoras de este tipo.
+
+7. Teléfonos inteligentes: Estos dispositivos compactos son un “ordenador de bolsillo” e integran tecnologías capaces de intercambiar información sin necesidad de cables, por medio de transmisión de señales. Para esta simulación usamos tres dispositivos de este tipo.
+
+
+### **Tipo de red:**
+Demos un vistazo a un escenario real: Normalmente, cuando navegamos por una red, nos encontramos muy lejos de los servidores que alojan los programas de usuario. La interacción cliente-servidor puede ocurrir en todo tipo de red, pero es común que se presente en las redes más extensas: Redes de área amplia (WAN) e internet, la cual sabemos que es la red principal a nivel mundial (Unión de múltiples subredes). 
+Redes WAN (Wide Area Network): Este tipo de redes abarcan una extensa área geográfica, por lo general países o un continente. internet, siendo más En general, las interacciones que ocurren en la internet 
+En este escenario, acercándonos a la realidad, esta red podría ser parte de una red de área extensa o simplemente de la internet, puesto que el servidor podría ubicarse en una ciudad, un país o un continente distinto al del cliente.
+
+
+### **Topología**:
+La topología lógica de una red define la manera como se conectan los elementos al medio de transmisión. Cuando se habla de topología de red, principalmente se refiere a tres tipos: Topología en bus, anillo y estrella, aunque también existen topologías híbridas (Combinaciones de topologías) u otras de tipo más complejo. 
+Esta red es una combinación de distintas topologías: Primero, identificamos la topología de la subred familiar (Dispositivos personales a enrutador), la cuál es de tipo estrella, pues cada dispositivo, por separado, se conecta a un punto central (Enrutador de casa). 
+Por último, podríamos afirmar que nuestra red simulada representa una parte muy pequeña de una red mucho más grande y compleja (Internet), por lo que debemos hablar de la topología de malla: Esta se efectúa mediante redes WAN (Wide Area Network) y contiene múltiples caminos; si uno de estos caminos falla, o está congestionado por el tráfico, la información puede tomar un rumbo distinto para llegar al mismo destino. El ejemplo más general de este tipo de red es la internet, donde comúnmente se usan enrutadores para interconectar redes separadas.
+
+#De aquí pa abajo ahorita se pone jaja
+
+### **Servicios y protocolos**:
+
+### Modelo y arquitectura:
 
 ## Conclusión
 
 ## Referencias
-
-
-Elementos de red, tipos de redes, topologías, arquitecturas, servicios, modelos, protocolos, etc.
