@@ -1,4 +1,4 @@
-# **Laboratorio No.1 - Redes y comunicación de datos**
+# **Simulación de una red de comunicación de datos básica**
 
 ## **Introducción**
 ¿Cómo se establece una red de comunicación de datos que permita a una familia navegar por una página web desde su casa, desde sus dispositivos personales?
