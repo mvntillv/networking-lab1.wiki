@@ -7,6 +7,9 @@ En el escenario final de la práctica comprenderemos cómo nuestros dispositivos
 Nota: Para esta práctica se ha omitido el uso de la disposición física de Cisco Packet Tracer, nos centraremos únicamente en la disposición lógica.
 
 ## **Red**
+
+![](https://github.com/mvntillv/networking-lab1/blob/main/Media/Red.png)
+
 ### **Tipo de red:**
 Demos un vistazo a un escenario real: Normalmente, cuando navegamos por una red, nos encontramos muy lejos de los servidores que alojan los programas de usuario. La interacción cliente-servidor puede ocurrir en todo tipo de red, pero es común que se presente en las redes más extensas: Redes de área amplia (WAN) e internet, la cual sabemos que es la red principal a nivel mundial (Unión de múltiples subredes). 
 Redes WAN (Wide Area Network): Este tipo de redes abarcan una extensa área geográfica, por lo general países o un continente. internet, siendo más En general, las interacciones que ocurren en la internet 
@@ -16,17 +19,31 @@ En este escenario, acercándonos a la realidad, esta red podría ser parte de un
 Esta red simulada está compuesta por siete tipos de elementos de red distintos:
 1. Servidor: El servidor es un elemento físico presente en una red de comunicación de datos, en la que funcionan uno o más programas de usuario (Software), además de su sistema operativo. Fundamentalmente, todos los ordenadores pueden usarse como servidores haciendo uso del software requerido. En esta simulación, el servidor se conecta a una nube mediante un cable directo, este es un cable de alambre de cobre de par trenzado para uso en red LAN (Local Area Network).
 
+![](https://github.com/mvntillv/networking-lab1/blob/main/Media/Server.png)
+
 2. Nube: La nube en Packet Tracer representa toda una red que no necesariamente se encuentra bajo nuestro control, como una red ISP (Internet Service Provider). Este elemento se usa para representar cualquier tecnología adicional diferente de Ethernet o serial. Para que esta nube transfiera información de una conexión a otra, hay que establecer circuitos virtuales permanentes, de manera que estos aseguren que el tráfico fluya correctamente por la red. En la red simulada, la nube se conecta al cable módem mediante un cable de tipo coaxial: Cable con dos conductores en un mismo eje (Un cilindro exterior en forma de malla metálica trenzada y un núcleo de cobre que transporta la información). 
+
+![](https://github.com/mvntillv/networking-lab1/blob/main/Media/Cloud.png)
 
 3. Cable módem: El cable módem transfiere la información mediante líneas de televisión por cable locales, cambiando entre señales analógicas y digitales. Este tipo de módem, junto a los de tecnología DSL (Digital Subscriber Line), son los dos tipos principales de acceso a internet de banda ancha. Este cable módem en particular, ofrece velocidades de transferencia de datos entre 1,5 y 2,5 Mbps, aunque la tasa de bits de un servicio de cable módem varía entre 2 y 100 Mbps o más. En esta simulación, el cable módem se conecta al enrutador familiar mediante un cable directo, este es un cable de alambre de cobre de par trenzado para uso en red LAN (Local Area Network).
 
+![](https://github.com/mvntillv/networking-lab1/blob/main/Media/Cable%20m%C3%B3dem.png)
+
 4. Router inalámbrico: Estos son los dispositivos físicos que los proveedores de servicios de internet distribuyen para que el usuario final pueda conectarse a la red de internet por cable o xDSL (x Digital Subscriber Line). Este enrutador Wi-Fi mezcla las funciones de red de un enrutador y un punto de acceso inalámbrico.
+
+![](https://github.com/mvntillv/networking-lab1/blob/main/Media/Router.png)
 
 5. Computadora personal: Es común que en un hogar haya una computadora de escritorio; las computadoras más recientes pueden incluir tarjetas Wi-Fi para permitir una conexión a internet con transmisión inalámbrica, pero la mayoría de estas usa una conexión por cable para entrar a la internet. Este es el único dispositivo conectado vía cable, los otros dispositivos de la red familiar establecen una conexión inalámbrica. En nuestra red simulada, la computadora personal se conecta al enrutador mediante un cable directo, este es un cable de alambre de cobre de par trenzado para uso en red LAN (Local Area Network).
 
+![](https://github.com/mvntillv/networking-lab1/blob/main/Media/PC.png)
+
 6. Computadoras portátiles: Este tipo de ordenadores generalmente integran una tarjeta Wi-Fi capaz de mantener una conexión a internet de forma inalámbrica. Para esta simulación usamos dos computadoras de este tipo.
 
+![](https://github.com/mvntillv/networking-lab1/blob/main/Media/Laptop.png)
+
 7. Teléfonos inteligentes: Estos dispositivos compactos son un “ordenador de bolsillo” e integran tecnologías capaces de intercambiar información sin necesidad de cables, por medio de transmisión de señales. Para esta simulación usamos tres dispositivos de este tipo.
+
+![](https://github.com/mvntillv/networking-lab1/blob/main/Media/Smartphone.png)
 
 ### **Topología**:
 La topología lógica de una red define la manera como se conectan los elementos al medio de transmisión. Cuando se habla de topología de red, principalmente se refiere a tres tipos: Topología en bus, anillo y estrella, aunque también existen topologías híbridas (Combinaciones de topologías) u otras de tipo más complejo. 
