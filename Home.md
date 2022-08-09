@@ -35,9 +35,18 @@ Por último, podríamos afirmar que nuestra red simulada representa una parte mu
 
 #De aquí pa abajo ahorita se pone jaja
 
-### **Servicios y protocolos**:
+### **Arquitectura**:
+Desde un punto de vista tipológico, la arquitectura es respectivamente calificada como LAN (Local Area Network), MAN (Metropolitan Area Network) y WAN (Wide Area Network), La red simulada en este proyecto es de corto alcance, para el uso de una pequeña familia mientras están en su hogar por lo que es de tipo LAN.
 
-### Modelo y arquitectura:
+### Modelo:
+El modelo usado en la red simulada es el osi, este modelo es un conjunto de protocolos que controla la comunicación entre los sistemas de la red. Consiste en dividir el sistema en 7 capas abstractas, cada una con una función específica y con comunicación entre la capa anterior y posterior a ella.
+- La capa 7 es responsable de los protocolos y la manipulación de datos de los que depende el software para presentar datos significativos al usuario.
+- La capa 6 está encargada de la traducción, el cifrado y la compresión de los datos, lo que hace que los datos se preparen para su consumo por las aplicaciones.
+- La capa 5 es la responsable de la apertura y cierre de comunicaciones entre dos dispositivos, se asegura de que la sesión permanezca abierta hasta que se transfieran todos los dato, y así mismo que se cierre a tiempo para no desperdiciar recursos.
+- La capa 4 es la responsable de las comunicaciones de extremo a extremo entre dos dispositivos y así mismo  es también la responsable del control de flujo y del control de errores entre redes (lo que no es necesario en este proyecto).
+- La capa 3 normalmente es la responsable de posibilitar las transferencias de datos entre dos redes diferentes, mas en este caso al estar usando una única red esta capa del modelo osi no es necesaria.
+- La capa 2 cumple la misma función que la 3, pero entre dispositivos de la misma red, rompiendo los paquetes de la capa de red en trozos más pequeños, y también controla errores como la capa de transporte pero dentro de la misma red.
+- La capa 1 es la capa física formada por cables y donde los datos se convierten en una secuencia de bits.
 
 ## Conclusión
 
